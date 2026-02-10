@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cloud IoT Monitoring Dashboard</title>
+</head>
+<body>
+    <h1>Cloud-Based IoT Event Monitoring</h1>
+
+    <table border="1">
+        <tr>
+            <th>Device ID</th>
+            <th>Temperature</th>
+            <th>Motion</th>
+            <th>Time</th>
+        </tr>
+
+        {% for event in events %}
+        <tr>
+            <td>{{ event.device_id }}</td>
+            <td>{{ event.temperature }}</td>
+            <td>{{ event.motion }}</td>
+            <td>{{ event.time }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
